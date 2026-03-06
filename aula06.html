@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+
+    <style>
+        body{
+            font-family: Arial,sans-serif;
+            margin: 10px;
+            background-color:#f4f4f4;
+           
+            
+        }
+
+        .container{
+            background-color: aliceblue;
+            padding: 30px;
+            border-radius: 5%;
+            box-shadow: 0 2px 10px black;
+            max-width: 500px;
+            margin: auto;
+            align-items: center;
+        }
+        
+        .form-group{
+            margin-bottom: 15px;
+        }
+
+        label{
+            display: block;
+            margin-bottom: 5 px;
+            font-weight: bold;
+            color: black;
+        }
+
+
+        input[type="text"],
+        inputt[ype="email"],
+        input[type="password"],
+        input[type="number"],
+        textarea
+        select{
+            width: calc(100%-22px);/*ajustar a largura considerando o padding e a borda*/
+            padding: 10px;
+            border:1px solid #ddd;
+            border-radius:4px;
+            box-sizing:border-box;/*inclui padding e borda na largura total*/
+            margin-top:5px
+
+        }
+
+        header{
+            background-color: bisque;
+            align-items: center;
+            justify-items: center;
+            height: 50px;
+            margin: 10px;
+        }
+    </style>
+
+
+
+
+</head>
+<body>
+    <header>
+    <h1>Criação de formulario em html</h1>
+    </header>
+<div class="container">
+    <form action="">
+        <label for="name">Nome </label>
+        <input name="nome" placeholder="digite seu nome" type="text">
+<br><br>
+        <label >E-mail</label>
+        <input name="email" type="email" placeholder="digite seu e-mail">
+<br> <br>   
+        <button type="submit">enviar</button>
+
+
+    </form>
+</div>
+</body>
+</html>
+
